@@ -3,11 +3,11 @@ On this page I would like to collect problems that occurred during the import an
 
 # 1. Error: "The object cannot be found" during import.
 
-## hypothesis
+## Hypothesis
 
 Omnis stores all information about an attribute of a class or window in separate subfolders. The existence of an attribute fixes Omnis to the existence of the folder. The folder contains further files with the parameters of the attribute. However, if the folder is empty, which can happen because Git is only interested in files and not in folders, the import fails.
 
-## solution approach
+## Solution approach
 
 1. Check which object it is
 1. Navigate to the appropriate location on the file system
@@ -17,10 +17,10 @@ Caution: The object is then of course also deleted
 
 # 2. Error: Error setting method text: [0].name (Unexpected error code: 1)
 
-## hypothesis
+## Hypothesis
 Variables are used in the code which are not defined in the class.json. 
 
-## solution approach
+## Solution approach
 
 1. Find out in git history what has last changed in the specified object.
 1. Check if something is lost during merging.
