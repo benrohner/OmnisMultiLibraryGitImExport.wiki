@@ -15,7 +15,7 @@ Omnis stores all information about an attribute of a class or window in separate
 Caution: The object is then of course also deleted
 
 
-# 1. Error: Error setting method text: [0].name (Unexpected error code: 1)
+# 2. Error: Error setting method text: [0].name (Unexpected error code: 1)
 
 ## hypothesis
 Variables are used in the code which are not defined in the class.json. 
