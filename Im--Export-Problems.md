@@ -30,7 +30,7 @@ Variables are used in the code which are not defined in the class.json.
 # 3. Merge conflict for same ident OR Error: Imported Object with a duplicate ident
 
 ## Hypothesis
-Two developers changed the same object at the same time in different branches. Problem mainly with UI elements.
+Two developers changed the same object at the same time in different branches. Problem appears mainly with UI elements, but can also be an issue with new methods in an object etc.
 
 ![Merge Conflict because of same Ident](https://raw.githubusercontent.com/benrohner/OmnisMultiLibraryGitImExport/assets/images/MergeConflict.png)
 
@@ -38,4 +38,11 @@ Two developers changed the same object at the same time in different branches. P
 
 ## Solution approach
 
-1. The idents must be adjusted manually in a text editor.
+The idents must be adjusted manually in a text editor.
+1.) Change the idents in the affected object.json files so that they are correctly in ascending order.
+2.) Enter the next free ident (last ident you used+1) to the class.jason file.
+
+![State after merge](https://raw.githubusercontent.com/benrohner/OmnisMultiLibraryGitImExport/assets/images/OverviewChanges.png)
+
+![Overview required changes](https://raw.githubusercontent.com/benrohner/OmnisMultiLibraryGitImExport/assets/images/ReorderIdents.png)
+
