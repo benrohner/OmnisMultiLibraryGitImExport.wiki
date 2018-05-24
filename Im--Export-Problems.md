@@ -32,6 +32,9 @@ Variables are used in the code which are not defined in the class.json.
 ## Hypothesis
 Two developers changed the same object at the same time in different branches. Problem mainly with UI elements.
 
+![Merge Conflict because of same Ident](https://raw.githubusercontent.com/benrohner/OmnisMultiLibraryGitImExport/assets/images/MergeConflict.png)
+
+![Error: Duplicate Ident](https://raw.githubusercontent.com/benrohner/OmnisMultiLibraryGitImExport/assets/images/ImportError.png)
 
 ## Solution approach
 
