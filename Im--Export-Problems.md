@@ -25,3 +25,14 @@ Variables are used in the code which are not defined in the class.json.
 1. Find out in git history what has last changed in the specified object.
 1. Check if something is lost during merging.
 1. Update missing entries, if necessary.  
+
+
+# 3. Merge conflict for same ident OR Error: Imported Object with a duplicate ident
+
+## Hypothesis
+Two developers changed the same object at the same time in different branches. Problem mainly with UI elements.
+
+
+## Solution approach
+
+1. The idents must be adjusted manually in a text editor.
