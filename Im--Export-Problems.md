@@ -40,7 +40,7 @@ Two developers changed the same object at the same time in different branches. P
 
 The idents must be adjusted manually in a text editor.
 1. Change the idents in the affected object.json files so that they are correctly in ascending order.
-1. Enter the next free ident (last ident you used+1) to the class.jason file.
+1. Enter the next free ident (last ident you used+1) to the class.json file.
 
 ![State after merge](https://raw.githubusercontent.com/benrohner/OmnisMultiLibraryGitImExport/assets/images/OverviewChanges.png)
 
